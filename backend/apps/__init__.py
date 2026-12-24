@@ -1,1 +1,1 @@
-CeritiChain backend apps module
+"""CeritiChain backend apps module"""
